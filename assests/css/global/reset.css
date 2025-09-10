@@ -1,0 +1,35 @@
+/* RESET */
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font: inherit;
+}
+
+:root {
+  --primary-color: #ffa500;
+  --secondary-color: #1a1a1a;
+  --white-clr: #fff;
+  --black-clr: #000;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+a {
+  color: var(--black-clr);
+  text-decoration: none;
+}
+ul {
+  list-style: none;
+}
+
+/*  */
+.container {
+  width: 90%;
+  max-width: 960px;
+  margin-inline: auto;
+}

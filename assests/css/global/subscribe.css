@@ -1,0 +1,40 @@
+#subscribe {
+  background-color: var(--secondary-color);
+  color: var(--white-clr);
+}
+#subscribe .container {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  min-height: 70px;
+  padding-block: 30px;
+  gap: 10px;
+}
+#subscribe .container > * {
+  flex: 1;
+}
+#subscribe .container h2 {
+  font-weight: bold;
+  font-size: 25px;
+  text-transform: capitalize;
+}
+#subscribe .container form {
+  display: flex;
+  align-items: center;
+  column-gap: 5px;
+}
+#subscribe .container form input {
+  padding: 8px 25px;
+}
+#subscribe .container form input[type="submit"] {
+  background-color: var(--primary-color);
+  border: 1px solid var(--primary-color);
+  color: var(--white-clr);
+  cursor: pointer;
+}
+@media (width >= 700px) {
+  #subscribe .container {
+    flex-direction: row;
+  }
+}

@@ -1,0 +1,13 @@
+footer {
+  background-color: var(--primary-color);
+  color: var(--white-clr);
+}
+footer .container {
+  min-height: 70px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+footer p {
+  text-align: center;
+}

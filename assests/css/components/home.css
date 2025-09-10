@@ -1,0 +1,55 @@
+@import url(../global/reset.css);
+@import url(../global/header.css);
+@import url(../global/subscribe.css);
+@import url(../global/footer.css);
+
+/* HERO SECTION */
+#hero {
+  background-image: url(../../images/showcase.jpg);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+#hero .container {
+  min-height: 500px;
+  color: var(--white-clr);
+  text-align: center;
+  padding-block: 20px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+#hero .container h1 {
+  font-weight: bold;
+  font-size: 30px;
+  margin-bottom: 20px;
+}
+
+/* HOME CONTENT SECTION */
+#home-content {
+  text-align: center;
+}
+#home-content .container {
+  display: grid;
+  grid-template-columns: repeat(1, 1fr);
+  gap: 20px;
+
+  padding-block: 30px;
+}
+#home-content .container img {
+  width: 100px;
+  height: auto;
+}
+#home-content h3 {
+  font-weight: bold;
+  margin-block: 30px;
+}
+
+@media (width >= 960px) {
+  #home-content .container {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
